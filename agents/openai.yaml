@@ -1,0 +1,6 @@
+interface:
+  display_name: "deepen"
+  short_description: "在不扩大范围的前提下，用一手依据和验收标准改写提示词，确认后执行。"
+
+policy:
+  allow_implicit_invocation: false
